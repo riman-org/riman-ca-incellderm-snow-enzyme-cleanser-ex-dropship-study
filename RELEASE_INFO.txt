@@ -1,0 +1,5 @@
+# v1.0.0 — RIMAN RESEARCH: Clinical Efficacy & Zero-Inventory Cold-Start Analysis of INCELLDERM Snow Enzyme Cleanser EX in the Canadian Market
+
+- Portal detail: https://www.riman.win/www/en/reports/detail/ca-incellderm-snow-enzyme-cleanser-ex-dropship-study.html
+- Theme hub: https://www.riman.win/www/en/reports/hub/growth.html
+- Dual DOIs: Kaggle 10.34740/kaggle/dsv/22383536 · Hugging Face 10.57967/hf/11688
