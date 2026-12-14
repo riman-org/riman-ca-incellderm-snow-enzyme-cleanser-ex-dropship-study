@@ -861,5 +861,9 @@
       ],
       "conclusion": "Le RIMAN Skincare INCELLDERM Snow Enzyme Cleanser EX démontre une efficacité clinique robuste et une supériorité sensorielle sur le marché canadien, notamment en ce qui concerne le nettoyage doux basé sur la papaïne et l'hydratation médiée par la glycérine dans les climats secs. Cependant, le modèle de drop-shipping sans stock souffre actuellement d'inefficiences structurelles qui suppriment l'adoption B2B, comme en témoigne un NPS négatif de -11,5. Les principaux obstacles sont les insuffisances tarifaires perçues pour les planificateurs indépendants et les processus de documentation réglementaire opaques. Le succès futur dépend de la découplage de la qualité du produit et de la complexité opérationnelle ; spécifiquement, en renforçant les actifs de support numérique, en simplifiant les matériaux de conformité de Santé Canada et en optimisant les structures de marge pour les entrepreneurs débutants. Sans ces interventions, le produit risque de rester un favori clinique de niche plutôt que d'atteindre une pénétration large du marché parmi les professionnels indépendants des soins de la peau."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
